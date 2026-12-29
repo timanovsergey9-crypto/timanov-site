@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050d20">
+<meta name="description" content="TIMANOV — Building What's Next. Технологии, цифровые продукты и решения будущего.">
+<title>TIMANOV — Building What's Next</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b19;--panel:#0a1730;--blue:#08baff;--cyan:#54e4ff;--white:#f4f8ff;--muted:#a9bad5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 35%,#092b59 0,transparent 42%),radial-gradient(ellipse at 8% 65%,#08224a 0,transparent 38%),var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1220px;margin:auto;padding:0 28px}
+header{height:82px;display:flex;align-items:center;border-bottom:1px solid #16345d;background:#050b19d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.nav{display:flex;align-items:center;justify-content:space-between;width:100%;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:4px;font-size:22px}.mark{width:42px;height:42px;border:3px solid var(--blue);clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%);display:grid;place-items:center;color:var(--cyan);font-size:24px;font-weight:800;text-shadow:0 0 12px var(--blue)}
+nav{display:flex;gap:30px;color:#d9e7fa;font-size:14px}nav a:hover{color:var(--cyan)}.nav-cta,.primary{border:1px solid var(--blue);border-radius:30px;padding:12px 20px;box-shadow:0 0 18px #00aaff44;color:white;background:#06204a}
+.hero{min-height:670px;display:grid;grid-template-columns:42% 58%;align-items:center;position:relative;padding-top:35px;padding-bottom:55px}.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:2%;top:16%;background:#087bd622;filter:blur(55px);z-index:-1}
+.mascot{width:100%;max-height:620px;object-fit:contain;object-position:center;filter:drop-shadow(0 10px 38px #007bff55);mask-image:linear-gradient(to bottom,black 88%,transparent 100%)}
+.copy{padding:35px 0 25px 28px}.eyebrow{color:var(--cyan);letter-spacing:7px;font-size:14px;font-weight:700}.copy h1{font-size:clamp(42px,6vw,76px);line-height:1.04;letter-spacing:5px;margin:12px 0 8px}.slogan{color:var(--cyan);font-size:clamp(14px,2vw,22px);letter-spacing:7px;font-weight:700}.copy h2{font-size:30px;margin:34px 0 8px}.copy p{color:#d4e2f5;font-size:18px;line-height:1.65;max-width:550px}.primary{display:inline-flex;margin-top:18px;padding:15px 26px;font-weight:700;transition:.2s}.primary:hover{transform:translateY(-3px);box-shadow:0 0 28px #00bfff88}
+.section{padding:60px 0 85px}.section h2{font-size:32px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 28px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;border:1px solid #14518a;border-radius:20px;background:linear-gradient(145deg,#10264a99,#071329);min-height:175px}.card .ico{font-size:28px}.card h3{margin:16px 0 8px}.card p{color:var(--muted);line-height:1.55;margin:0}
+footer{border-top:1px solid #17365e;padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.chat-launch{position:fixed;right:24px;bottom:22px;z-index:10;width:76px;height:76px;border-radius:50%;border:2px solid var(--blue);background:#071a38;box-shadow:0 0 25px #00aaff77;cursor:pointer;overflow:hidden;padding:0}.chat-launch img{width:100%;height:100%;object-fit:cover;object-position:30% 20%}
+.chat{position:fixed;right:24px;bottom:110px;width:min(360px,calc(100vw - 32px));background:#07152d;border:1px solid #087bdc;border-radius:22px;z-index:11;box-shadow:0 12px 50px #000b;overflow:hidden;display:none}.chat.open{display:block}.chat-head{padding:16px 18px;background:#0b2550;display:flex;justify-content:space-between;align-items:center}.chat-head small{color:#6ee6ff}.chat-body{padding:18px}.bubble{background:#142b50;border-radius:15px;padding:14px;line-height:1.5;font-size:14px}.quick{display:grid;gap:9px;margin-top:14px}.quick button{background:#0b2041;border:1px solid #1764a5;color:#eaf6ff;border-radius:20px;padding:10px;cursor:pointer}.quick button:hover{border-color:var(--cyan)}.chat-note{font-size:11px;color:#8da7c8;margin:14px 0 0}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:10px;min-height:auto}.mascot{max-height:420px;width:90%;margin:auto}.copy{padding:0 0 35px;text-align:center}.copy p{margin-left:auto;margin-right:auto}.cards{grid-template-columns:1fr}.brand{font-size:18px}.nav-cta{font-size:12px;padding:10px 13px}.section{padding:40px 0 60px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">T</span><span>TIMANOV</span></a>
+<nav><a href="#home">Главная</a><a href="#products">Продукты</a><a href="#about">О компании</a><a href="#contact">Контакты</a></nav>
+<a class="nav-cta" href="#products">Начать сейчас&nbsp; →</a>
+</div></header>
+<main id="home" class="wrap">
+<section class="hero">
+<img class="mascot" src="assets/nex-mascot.jpg" alt="NEX — дружелюбный цифровой талисман TIMANOV">
+<div class="copy">
+<div class="eyebrow">WELCOME TO THE NEXT</div>
+<h1>TIMANOV</h1><div class="slogan">BUILDING WHAT’S NEXT.</div>
+<h2>Привет! Я <span style="color:var(--cyan)">NEX</span> 👋</h2>
+<p>Я цифровой помощник TIMANOV. Помогу познакомиться с нашими идеями, продуктами и технологиями.</p>
+<a class="primary" href="#products">Познакомиться с продуктами&nbsp; →</a>
+</div></section>
+<section class="section" id="products"><h2>Технологии для новых возможностей</h2><p class="sub">Экосистема цифровых решений TIMANOV.</p>
+<div class="cards">
+<article class="card"><div class="ico">✦</div><h3>NEXORA</h3><p>Экосистема цифровых продуктов и полезных инструментов.</p></article>
+<article class="card"><div class="ico">◈</div><h3>Smart Shopping</h3><p>Помощь в сравнении предложений и выборе выгодных покупок.</p></article>
+<article class="card"><div class="ico">⌘</div><h3>AI & Automation</h3><p>Идеи и решения, которые делают цифровые задачи проще.</p></article>
+</div></section>
+<section class="section" id="about"><h2>Создаём то, что будет дальше</h2><p class="sub">Начинаем с реальных задач. Ценим простоту, удобство и ответственное отношение к данным.</p></section>
+</main>
+<footer id="contact"><div class="wrap foot"><span>◈ TIMANOV × NEX × NEXORA</span><span>BUILDING WHAT’S NEXT.</span><span>Контакты: nexoraoff01@gmail.com</span></div></footer>
+<button class="chat-launch" id="chatLaunch" aria-label="Открыть помощника NEX"><img src="assets/nex-mascot.jpg" alt=""></button>
+<aside class="chat" id="chat" aria-label="Помощник NEX">
+<div class="chat-head"><div><strong>NEX</strong><br><small>Цифровой помощник TIMANOV</small></div><button id="chatClose" aria-label="Закрыть" style="background:none;border:0;color:white;font-size:22px;cursor:pointer">×</button></div>
+<div class="chat-body"><div class="bubble" id="reply">Привет! 👋 Я NEX. Чем могу помочь? Пока я умею показывать основные разделы сайта.</div>
+<div class="quick"><button data-reply="TIMANOV — технологический бренд, который создаёт цифровые продукты и полезные решения.">О компании</button><button data-reply="NEXORA — экосистема цифровых продуктов TIMANOV. Посмотри карточки в разделе «Продукты».">Продукты</button><button data-reply="Напиши нам: nexoraoff01@gmail.com">Связаться с нами</button></div>
+<p class="chat-note">Демо-помощник: ответы заранее подготовлены, ИИ пока не подключён.</p></div></aside>
+<script>
+const chat=document.getElementById('chat');
+document.getElementById('chatLaunch').addEventListener('click',()=>chat.classList.toggle('open'));
+document.getElementById('chatClose').addEventListener('click',()=>chat.classList.remove('open'));
+document.querySelectorAll('[data-reply]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('reply').textContent=b.dataset.reply;}));
+</script>
+</body></html>
