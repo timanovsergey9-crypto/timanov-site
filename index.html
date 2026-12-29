@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#050b19">
+<meta name="theme-color" content="#05160F">
 <meta name="description" content="TIMANOV — Building What's Next. Independent technology brand creating useful digital products and intelligent experiences.">
 <title>TIMANOV — Building What's Next</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -133,13 +133,202 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 .card{display:flex;flex-direction:column;align-items:flex-start;min-height:290px}.card-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}.card-status{display:inline-flex;align-items:center;padding:6px 9px;border-radius:999px;font-size:9px;font-weight:800;letter-spacing:1px;white-space:nowrap;border:1px solid #31577a;background:#0a1c32;color:#b8cce4}.status-live{color:#8df2d5;border-color:#287c72;background:#0b302e}.status-progress{color:#8bdcff;border-color:#28628b;background:#0a2945}.status-research{color:#c4b8ff;border-color:#594b8d;background:#211b3c}
 .card h3{margin:18px 0 9px}.card p{flex:1}.product-tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 0}.product-tags span{padding:6px 9px;border-radius:8px;background:#0a2340;border:1px solid #1c4d77;color:#c6e8ff;font-size:10px;font-weight:700}.card .card-link{margin-top:19px}.muted-link{color:#8fa8c5}
 @media(max-width:600px){.ecosystem-intro{border-radius:16px;justify-content:flex-start;line-height:1.5;padding:12px 14px;margin:-8px 0 22px}.card{min-height:0}.product-tags span{font-size:9px}}
+
+/* Emerald & Gold prestige theme — visual restyle only */
+:root{--bg:#05160F;--panel:#0a2418;--blue:#D3AE5D;--cyan:#E4C98A;--white:#F6F1E4;--muted:#C9BBA0;--line:#3d5a40}
+body{background:#000C0A;color:#F6F1E4}
+body:before{background:
+ radial-gradient(ellipse at 78% 18%,rgba(39,72,48,.55),transparent 36%),
+ radial-gradient(ellipse at 12% 38%,rgba(18,58,38,.42),transparent 38%),
+ radial-gradient(ellipse at 50% 80%,rgba(211,174,93,.08),transparent 40%),
+ linear-gradient(180deg,#000C0A 0%,#05160F 46%,#000C0A 100%)}
+body:after{opacity:.55;background:
+ repeating-linear-gradient(118deg,transparent 0 90px,rgba(211,174,93,.035) 91px,transparent 94px),
+ repeating-linear-gradient(28deg,transparent 0 140px,rgba(39,72,48,.08) 142px,transparent 146px),
+ radial-gradient(ellipse at 50% 120%,transparent 35%,rgba(0,0,0,.5) 100%)}
+header{background:#000C0Acc;border-bottom:1px solid #D3AE5D33}
+.mark{background:linear-gradient(145deg,#F3D48A,#B8893A);color:#1a1408;filter:drop-shadow(0 0 12px #D3AE5D66)}
+.brand{color:#F3E6C4}
+nav{color:#E7D7B0}nav a:hover{color:#F3D48A}
+.lang{border-color:#D3AE5D66;background:#071910}
+.lang button{color:#C9BBA0}
+.lang button.active{background:#1c3a28;color:#F6E7C1;box-shadow:0 0 15px #D3AE5D33}
+nav.open{background:#04140ef5;border-bottom-color:#D3AE5D44}
+.nav-cta,.btn{border:1px solid #D3AE5D;background:linear-gradient(110deg,#0c2418,#143524);color:#F6E7C1;box-shadow:0 0 24px #D3AE5D22}
+.nav-cta:hover,.btn:hover{box-shadow:0 8px 32px #D3AE5D44;border-color:#F3D48A}
+.btn.secondary{background:#071910cc;border-color:#D3AE5D88;color:#F3E6C4;box-shadow:none}
+.menu-toggle{border-color:#D3AE5D66;background:#0a2418;color:#F6E7C1}
+.kicker,.tagline,.overline{color:#E4C98A}
+.pulse{background:#E4C98A;box-shadow:0 0 14px #D3AE5D}
+.gradient{background:linear-gradient(100deg,#FFF6DE 8%,#F0D48A 48%,#C8963E 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy h1{text-shadow:0 0 35px #D3AE5D33}
+.hero-copy p{color:#D9CBB0}
+.hero-copy h2{color:#F6F1E4}.hero-copy h2 span{color:#E4C98A!important}
+.micro,.scroll-cue{color:#B7A684}
+.scroll-cue:before,.scroll-cue:after{background:#D3AE5D66}
+.visual:before{background:radial-gradient(circle,#1d6a3e55 0%,#0d3a2466 42%,transparent 70%)}
+.orbit{border-color:#D3AE5D55;box-shadow:0 0 24px #D3AE5D18}
+.orbit.three{border-color:#D3AE5D33}
+.orbit:after{background:#E4C98A;box-shadow:0 0 20px 4px #D3AE5D}
+.float-chip{border-color:#D3AE5D66;background:#071910d9;color:#F6E7C1}
+.chip-dot{color:#E4C98A}
+.visual:after{background:linear-gradient(90deg,transparent,#E4C98A,transparent);box-shadow:0 0 20px #D3AE5D}
+.holo{background:#D3AE5D44}
+.section h2{color:#F6F1E4}
+.section-head p{color:#C9BBA0}
+.card{border-color:#D3AE5D44;background:linear-gradient(145deg,rgba(16,48,32,.9),rgba(4,16,12,.94))}
+.card:hover{border-color:#E4C98A;box-shadow:0 18px 50px #00000088}
+.card:before{background:#D3AE5D22}
+.card-icon{border-color:#D3AE5D66;color:#E4C98A;background:#0c2418;box-shadow:0 0 25px #D3AE5D22}
+.card p{color:#C9BBA0}
+.card-link{color:#E4C98A}
+.card-status{border-color:#D3AE5D55;background:#0a2418;color:#E7D7B0}
+.status-live{color:#E4C98A;border-color:#8d7336;background:#1a2a16}
+.status-progress{color:#F0D48A;border-color:#8d7336;background:#1c2414}
+.status-research{color:#E7D7B0;border-color:#6d6244;background:#1a2218}
+.product-tags span{background:#0c2418;border-color:#D3AE5D44;color:#F0D48A}
+.ecosystem-intro{border-color:#D3AE5D55;background:linear-gradient(100deg,#0b2418dd,#123222dd);color:#D9CBB0}
+.ecosystem-brand{color:#F6F1E4}.ecosystem-divider{color:#D3AE5D}.ecosystem-arrow,.ecosystem-intro strong{color:#E4C98A}
+.about-panel{border-color:#D3AE5D44;background:linear-gradient(145deg,#0d2a1c,#06140e)}
+.about-panel:after{color:#D3AE5D22}
+.about-panel p,.principle span{color:#C9BBA0}
+.check{background:#1c3a28;color:#E4C98A}
+.contact-box{border-color:#D3AE5D66;background:radial-gradient(ellipse at 85% 20%,#D3AE5D22,transparent 50%),linear-gradient(120deg,#0d2a1c,#06140e);box-shadow:0 0 70px #D3AE5D14,inset 0 1px #ffffff12}
+.contact-box p{color:#C9BBA0}
+footer{border-top-color:#D3AE5D33;color:#B7A684}
+.foot-brand{color:#F3E6C4}
+.chat-launch{border-color:#D3AE5D;background:#071910;box-shadow:0 0 0 7px #D3AE5D1a,0 0 30px #D3AE5D66}
+.chat-launch img{object-fit:cover;object-position:center}
+.chat{background:#071910;border-color:#D3AE5D}
+.chat-head{background:#123222}
+.chat-head small{color:#E4C98A}
+.bubble{background:#123222;color:#F6F1E4}
+.quick button{background:#0c2418;border-color:#D3AE5D66;color:#F6E7C1}
+.chat-note{color:#B7A684}
+.muted-link{color:#C9BBA0}
+
+/* Full NEX, no oval crop or over-zoom */
+.mascot-wrap{animation:none}
+.visual .mascot,
+.mascot{
+ width:100%!important;
+ height:100%!important;
+ max-width:100%!important;
+ object-fit:contain!important;
+ object-position:center bottom!important;
+ clip-path:none!important;
+ transform:none!important;
+ animation:none!important;
+ filter:drop-shadow(0 18px 36px #00000088)!important;
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 88%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%,#000 88%,transparent 100%);
+ mask-composite:intersect;
+ background:transparent;
+}
+.mascot-still{display:none}
+.mascot-wrap:after{display:none}
+.visual{overflow:visible}
+@media(max-width:1100px){
+ .visual{height:520px;overflow:visible}
+ .mascot-wrap{height:500px;width:min(100%,400px)}
+}
+@media(max-width:600px){
+ .visual{height:460px;overflow:visible;margin:0 auto}
+ .mascot-wrap{width:min(100%,340px);height:440px}
+ .float-chip{z-index:3}
+ .chip-a{top:6%;left:0}
+ .chip-c{top:4%;right:0}
+ .chip-b{right:0;bottom:8%}
+}
+@media(max-width:600px){
+ .chat-launch{width:52px;height:52px;right:12px;bottom:12px}
+ .hero-copy p{padding:0 62px 0 8px}
+}
+@media(prefers-reduced-motion:reduce){
+ .mascot-wrap video.mascot{display:none!important}
+ .mascot-still{display:block!important}
+}
+
+
+@keyframes chipGlow{50%{box-shadow:0 8px 35px #D3AE5D33;border-color:#E4C98A}}
+.float-chip{border-color:#D3AE5D88!important}
+
+/* Living emerald marble background, navigation and product catalog */
+html,body{background:#000C0A}
+body:before{background:linear-gradient(180deg,rgba(0,12,10,.28),rgba(5,22,15,.18) 45%,rgba(0,12,10,.42)),url("/assets/emerald-marble-bg.jpg") center/cover no-repeat!important;animation:marbleDrift 36s ease-in-out infinite alternate;opacity:1}
+body:after{opacity:.35!important}
+#stars{z-index:0;opacity:1;mix-blend-mode:screen}
+header,main,footer,.chat-launch,.chat{position:relative;z-index:1}
+header{position:sticky;z-index:30;background:#03110ccc;border-bottom:1px solid #D3AE5D44}
+.chat-launch,.chat{position:fixed;z-index:40}
+.chat{z-index:41}
+
+nav a.active,nav .nav-products>a.active{color:#F3D48A}
+nav a.active:after{content:"";display:block;height:1px;margin-top:5px;background:linear-gradient(90deg,transparent,#E4C98A,transparent)}
+.nav-products{position:relative}
+.nav-products>a{display:inline-flex;align-items:center;gap:6px}
+.drop-caret{font-size:10px;opacity:.8}
+.drop-menu{display:none;position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);min-width:250px;padding:8px;border:1px solid #D3AE5D66;border-radius:16px;background:#04140ef2;box-shadow:0 18px 40px #00000088;z-index:35}
+.nav-products:hover .drop-menu,.nav-products:focus-within .drop-menu,.nav-products.open .drop-menu{display:grid;gap:2px}
+.drop-menu a{display:block;padding:9px 12px;border-radius:10px;color:#F6E7C1;font-size:13px;white-space:nowrap}
+.drop-menu a:hover,.drop-menu a:focus{background:#143524;color:#F3D48A}
+.drop-menu a:after{display:none!important}
+
+.nex-stage{position:relative;height:100%;aspect-ratio:3/4;max-width:100%;margin:auto}
+.nex-stage .mascot,.nex-stage video.mascot,.nex-stage img.mascot{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 26%,#000 74%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 16%,#000 74%,transparent 100%)!important;
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 26%,#000 74%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 16%,#000 74%,transparent 100%)!important;
+  mask-composite:intersect}
+.sphere-fx{position:absolute;left:21.1%;top:33.1%;width:15.6%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;z-index:2}
+.sphere-glow{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(255,226,150,.55),rgba(211,174,93,.18) 46%,transparent 70%);animation:spherePulse 2.8s ease-in-out infinite;mix-blend-mode:screen}
+.sphere-ring{position:absolute;inset:-28%;border-radius:50%;border:1.5px solid transparent;border-top-color:#F6E2A8;border-right-color:#D3AE5D88;box-shadow:0 0 12px #D3AE5D66;animation:sphereSpin 5.5s linear infinite}
+.sphere-ring.two{inset:-46%;border-top-color:transparent;border-bottom-color:#F3D48A;border-left-color:#E4C98A99;animation-duration:8s;animation-direction:reverse;opacity:.85}
+.sphere-spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#FFF4D0;box-shadow:0 0 8px 2px #F0D48A;animation:sparkOrbit 4.2s linear infinite}
+@keyframes spherePulse{0%,100%{opacity:.45;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes sphereSpin{to{transform:rotate(360deg)}}
+@keyframes sparkOrbit{from{transform:rotate(0deg) translateX(150%) rotate(0)}to{transform:rotate(360deg) translateX(150%) rotate(-360deg)}}
+@keyframes marbleDrift{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.06) translate3d(-1.2%,.8%,0)}}
+
+.product-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.product-card{grid-column:span 2;display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid #D3AE5D55;border-radius:20px;background:linear-gradient(160deg,rgba(12,40,28,.82),rgba(3,14,10,.88));backdrop-filter:blur(10px);min-height:230px}
+.product-card:nth-child(4){grid-column:2 / span 2}
+.product-card:nth-child(5){grid-column:4 / span 2}
+.product-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;border:1px solid #D3AE5D77;color:#F0D48A;background:#0c2418;font-size:20px;margin-bottom:14px}
+.product-card h3{margin:0 0 8px;font-size:18px;color:#F6F1E4}
+.product-card p{margin:0 0 18px;color:#D9CBB0;line-height:1.55;font-size:14px;flex:1}
+.product-card .btn{padding:10px 16px}
+.hero-actions{flex-wrap:wrap}
+
+footer .foot{align-items:center}
+.foot-nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot-nav a{color:#E7D7B0}
+.foot-nav a:hover{color:#F3D48A}
+
+@media(max-width:1100px){
+  .nav-products{width:100%}
+  .drop-menu{position:static;transform:none;display:grid;gap:2px;margin-top:8px;min-width:0;width:100%;background:transparent;border:0;box-shadow:none;padding:0 0 0 12px}
+  .drop-menu a{padding:7px 8px}
+  .product-grid{grid-template-columns:1fr 1fr}
+  .product-card,.product-card:nth-child(4),.product-card:nth-child(5){grid-column:auto}
+}
+@media(max-width:700px){
+  .product-grid{grid-template-columns:1fr}
+  body:before{background-size:cover!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body:before{animation:none!important}
+  .sphere-glow,.sphere-ring,.sphere-spark{animation:none!important}
+}
+
 </style></head>
 <body>
 <canvas id="stars" aria-hidden="true"></canvas>
 <header><div class="wrap nav">
 <a class="brand" href="#home" aria-label="TIMANOV home"><span class="mark">T</span><span>TIMANOV</span></a>
-<nav id="mainNav"><a href="#home" data-i18n="navHome">Главная</a><a href="#products" data-i18n="navProducts">Направления</a><a href="#about" data-i18n="navAbout">О компании</a><a href="#contact" data-i18n="navContact">Контакты</a></nav>
-<div class="nav-right"><div class="lang" aria-label="Language"><button class="active" data-lang="ru">RU</button><button data-lang="en">EN</button></div><a class="nav-cta" href="#products" data-i18n="navCta">Исследовать&nbsp; ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+<nav id="mainNav"><a href="#home" data-i18n="navHome" data-nav="home">Главная</a><div class="nav-products"><a href="#catalog" data-i18n="navProducts" data-nav="catalog">Продукты <span class="drop-caret" aria-hidden="true">▾</span></a><div class="drop-menu" id="productMenu"><a href="https://timanov.online/ru/quotemaker/" data-ru="https://timanov.online/ru/quotemaker/" data-en="https://timanov.online/quotemaker/" target="_blank" rel="noopener">NEXORA QuoteMaker</a><a href="https://timanov.online/ru/invoice-control/" data-ru="https://timanov.online/ru/invoice-control/" data-en="https://timanov.online/invoice-control/" target="_blank" rel="noopener">Invoice Control</a><a href="https://timanov.online/ru/wedding/" data-ru="https://timanov.online/ru/wedding/" data-en="https://timanov.online/wedding/" target="_blank" rel="noopener">NEXORA Wedding</a><a href="https://timanov.online/trading-intelligence/" target="_blank" rel="noopener">NEXORA Trading Intelligence</a><a href="https://timanov.online/tracker/about.html" target="_blank" rel="noopener">NEXORA Forge</a></div></div><a href="#about" data-i18n="navAbout" data-nav="about">О компании</a><a href="#contact" data-i18n="navContact" data-nav="contact">Контакты</a></nav>
+<div class="nav-right"><div class="lang" aria-label="Language"><button class="active" data-lang="ru">RU</button><button data-lang="en">EN</button></div><a class="nav-cta" href="#catalog" data-i18n="navCta">Продукты&nbsp; ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
 </div></header>
 <main id="home">
 <section class="hero wrap">
@@ -148,22 +337,30 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 <h1 class="gradient">TIMANOV</h1><div class="tagline">BUILDING WHAT’S NEXT.</div>
 <h2><span data-i18n="hello">Привет, я</span> <span style="color:var(--cyan)">NEX</span> 👋</h2>
 <p data-i18n="heroText">Я цифровой проводник в мире TIMANOV. Здесь рождаются полезные продукты, смелые идеи и технологии, которые делают повседневные задачи проще.</p>
-<div class="hero-actions"><a class="btn" href="#products"><span data-i18n="explore">Открыть экосистему</span> <span>↗</span></a><a class="btn secondary" href="#about" data-i18n="learn">Узнать о TIMANOV</a></div>
+<div class="hero-actions"><a class="btn" href="#catalog"><span data-i18n="heroProducts">Продукты</span> <span>↗</span></a><a class="btn secondary" href="#products"><span data-i18n="explore">Открыть экосистему</span> <span>↗</span></a><a class="btn secondary" href="#about" data-i18n="learn">Узнать о TIMANOV</a></div>
 <div class="micro" data-i18n="micro">ИДЕИ → ПРОТОТИПЫ → РЕШЕНИЯ</div>
 </div>
 <div class="visual" aria-label="NEX mascot in a futuristic environment">
 <div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div>
-<div class="mascot-wrap"><img class="mascot" src="assets/nex-mascot.jpg" alt="NEX — friendly TIMANOV digital mascot"><div class="holo"></div></div>
+<div class="mascot-wrap"><div class="nex-stage"><video class="mascot" autoplay muted loop playsinline preload="metadata" poster="/assets/nex-alive-poster.jpg" aria-label="NEX — friendly TIMANOV digital mascot"><source src="/assets/nex-alive.webm" type="video/webm"><source src="/assets/nex-alive.mp4" type="video/mp4"></video><img class="mascot mascot-still" src="/assets/nex-alive-poster.jpg" alt="NEX — friendly TIMANOV digital mascot"><div class="sphere-fx" aria-hidden="true"><span class="sphere-glow"></span><span class="sphere-ring"></span><span class="sphere-ring two"></span><span class="sphere-spark"></span></div></div><div class="holo"></div></div>
 <div class="float-chip chip-a"><span class="chip-dot">✦</span><span data-i18n="chipOne">Идеи становятся реальностью</span></div>
 <div class="float-chip chip-b"><span class="chip-dot">◈</span><span data-i18n="chipTwo">Digital products</span></div>
 <div class="float-chip chip-c"><span class="chip-dot">●</span><span data-i18n="chipThree">Future in progress</span></div>
 </div>
 <div class="scroll-cue" data-i18n="scroll">ПРОКРУТИ ВНИЗ</div>
 </section>
+<section class="section wrap" id="catalog"><div class="section-head reveal"><div class="overline" data-i18n="catalogOver">ПРОДУКТЫ TIMANOV</div><h2 data-i18n="catalogTitle">Наши продукты</h2><p data-i18n="catalogSub">Выберите продукт и откройте его. Каждый инструмент решает одну понятную задачу.</p></div>
+<div class="product-grid">
+<article class="product-card reveal"><div class="product-icon" aria-hidden="true">▤</div><h3>NEXORA QuoteMaker</h3><p data-i18n="prodQuote">Генератор коммерческих предложений и смет: услуги, количество и цены, итог можно сохранить в PDF.</p><a class="btn" href="https://timanov.online/ru/quotemaker/" data-ru="https://timanov.online/ru/quotemaker/" data-en="https://timanov.online/quotemaker/" target="_blank" rel="noopener"><span data-i18n="openProduct">Открыть</span> <span>↗</span></a></article>
+<article class="product-card reveal"><div class="product-icon" aria-hidden="true">▣</div><h3>Invoice Control</h3><p data-i18n="prodInvoice">Учёт счетов и оплат: сроки, просроченные счета и отметка об оплате.</p><a class="btn" href="https://timanov.online/ru/invoice-control/" data-ru="https://timanov.online/ru/invoice-control/" data-en="https://timanov.online/invoice-control/" target="_blank" rel="noopener"><span data-i18n="openProduct">Открыть</span> <span>↗</span></a></article>
+<article class="product-card reveal"><div class="product-icon" aria-hidden="true">♡</div><h3>NEXORA Wedding</h3><p data-i18n="prodWedding">Планировщик свадьбы: задачи, бюджет, список гостей и расписание дня.</p><a class="btn" href="https://timanov.online/ru/wedding/" data-ru="https://timanov.online/ru/wedding/" data-en="https://timanov.online/wedding/" target="_blank" rel="noopener"><span data-i18n="openProduct">Открыть</span> <span>↗</span></a></article>
+<article class="product-card reveal"><div class="product-icon" aria-hidden="true">◈</div><h3>NEXORA Trading Intelligence</h3><p data-i18n="prodTrade">Исследовательская бета: обзор рынков, Nasdaq 100 и тепловая карта. Без торговых сигналов и инвестиционных советов.</p><a class="btn" href="https://timanov.online/trading-intelligence/" target="_blank" rel="noopener"><span data-i18n="openProduct">Открыть</span> <span>↗</span></a></article>
+<article class="product-card reveal"><div class="product-icon" aria-hidden="true">⚒</div><h3>NEXORA Forge</h3><p data-i18n="prodForge">Дневник силовых тренировок: подходы, вес, повторы, графики и таймер отдыха.</p><a class="btn" href="https://timanov.online/tracker/about.html" target="_blank" rel="noopener"><span data-i18n="openProduct">Открыть</span> <span>↗</span></a></article>
+</div></section>
 <section class="section wrap" id="products"><div class="section-head reveal"><div class="overline" data-i18n="directions">ЭКОСИСТЕМА И ПРОЕКТЫ</div><h2 data-i18n="productsTitle">Полезные цифровые решения — в одном пространстве</h2><p data-i18n="productsSub">TIMANOV развивает технологические проекты. NEXORA объединяет готовые цифровые продукты, а новые направления проходят отдельную разработку и проверку.</p></div>
 <div class="ecosystem-intro reveal"><span class="ecosystem-brand">TIMANOV</span><span class="ecosystem-divider">/</span><span data-i18n="brandRole">технологический бренд</span><span class="ecosystem-arrow">→</span><strong>NEXORA</strong><span data-i18n="ecosystemRole">экосистема цифровых продуктов</span></div>
 <div class="cards">
-<article class="card reveal card-featured"><div class="card-top"><div class="card-icon">✧</div><span class="card-status status-live" data-i18n="badgeEcosystem">ЭКОСИСТЕМА</span></div><h3>NEXORA</h3><p data-i18n="p1">Отдельная экосистема цифровых инструментов для повседневных и рабочих задач. Внутри — самостоятельные мини-приложения, каждое решает конкретную проблему.</p><div class="product-tags"><span>Invoice Control</span><span>NEXORA Wedding</span><span>QuoteMaker</span></div><a class="card-link" href="https://nexora-hq.eda123.workers.dev/" target="_blank" rel="noopener" data-i18n="openEcosystem">Открыть экосистему ↗</a></article>
+<article class="card reveal card-featured"><div class="card-top"><div class="card-icon">✧</div><span class="card-status status-live" data-i18n="badgeEcosystem">ЭКОСИСТЕМА</span></div><h3>NEXORA</h3><p data-i18n="p1">Отдельная экосистема цифровых инструментов для повседневных и рабочих задач. Внутри — самостоятельные мини-приложения, каждое решает конкретную проблему.</p><div class="product-tags"><span>Invoice Control</span><span>NEXORA Wedding</span><span>QuoteMaker</span></div><a class="card-link" href="https://timanov.online/" target="_blank" rel="noopener" data-i18n="openEcosystem">Открыть экосистему ↗</a></article>
 <article class="card reveal"><div class="card-top"><div class="card-icon">◈</div><span class="card-status status-progress" data-i18n="badgeDevelopment">В РАЗРАБОТКЕ</span></div><h3>SMART SHOPPING</h3><p data-i18n="p2">Помощник для разумных покупок: сравнение не только цены товара, но и доставки, надёжности продавца, возврата и итоговой стоимости.</p><span class="card-link muted-link" data-i18n="inDevelopment">Разработка продолжается</span></article>
 <article class="card reveal"><div class="card-top"><div class="card-icon">⌘</div><span class="card-status status-research" data-i18n="badgeResearch">ИССЛЕДОВАНИЕ</span></div><h3>AI & AUTOMATION</h3><p data-i18n="p3">Эксперименты с ИИ и автоматизацией процессов — от полезных помощников до инструментов, которые сокращают рутинную работу.</p><span class="card-link muted-link" data-i18n="inResearch">Исследуем возможности</span></article>
 </div></section>
@@ -172,26 +369,41 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 <div class="principles reveal"><div class="principle"><div class="check">✓</div><div><strong data-i18n="v1">Сначала реальная потребность</strong><span data-i18n="vd1">Создаём продукты вокруг задач, которые действительно существуют.</span></div></div><div class="principle"><div class="check">✓</div><div><strong data-i18n="v2">Простота и доступность</strong><span data-i18n="vd2">Продумываем понятный интерфейс и удобство на любом экране.</span></div></div><div class="principle"><div class="check">✓</div><div><strong data-i18n="v3">Ответственность и доверие</strong><span data-i18n="vd3">Честно обозначаем возможности продуктов и бережно относимся к данным.</span></div></div></div></div></section>
 <section class="contact wrap" id="contact"><div class="contact-box reveal"><div><div class="overline" data-i18n="contactOver">ДАВАЙТЕ СОЗДАВАТЬ БУДУЩЕЕ</div><h2 data-i18n="contactTitle">Есть идея? Обсудим.</h2><p data-i18n="contactText">Открыты к вопросам, предложениям и сотрудничеству.</p></div><a class="btn" href="mailto:nexoraoff01@gmail.com">nexoraoff01@gmail.com&nbsp; ↗</a></div></section>
 </main>
-<footer><div class="wrap foot"><span class="foot-brand">◈ TIMANOV × NEX × NEXORA</span><span>BUILDING WHAT’S NEXT.</span><span>© <span id="year"></span> TIMANOV</span></div></footer>
-<button class="chat-launch" id="chatLaunch" aria-label="Open NEX assistant"><img src="assets/nex-mascot.jpg" alt=""></button>
+<footer><div class="wrap foot"><span class="foot-brand">◈ TIMANOV × NEX × NEXORA</span><nav class="foot-nav" aria-label="Footer"><a href="#home" data-i18n="navHome">Главная</a><a href="#catalog" data-i18n="navProducts">Продукты</a><a href="#about" data-i18n="navAbout">О компании</a><a href="#contact" data-i18n="navContact">Контакты</a></nav><span>BUILDING WHAT’S NEXT.</span><span>© <span id="year"></span> TIMANOV</span></div></footer>
+<button class="chat-launch" id="chatLaunch" aria-label="Open NEX assistant"><img src="/assets/nex-emerald-face.jpg" alt=""></button>
 <aside class="chat" id="chat" aria-label="NEX assistant"><div class="chat-head"><div><strong>NEX</strong><br><small data-i18n="chatRole">Цифровой проводник TIMANOV</small></div><button id="chatClose" aria-label="Close">×</button></div><div class="chat-body"><div class="bubble" id="reply" data-i18n="chatWelcome">Привет! 👋 Я NEX. Могу рассказать о TIMANOV и наших направлениях.</div><div class="quick"><button data-topic="company" data-i18n="chatAbout">О TIMANOV</button><button data-topic="products" data-i18n="chatProducts">Наши направления</button><button data-topic="contact" data-i18n="chatContact">Связаться с командой</button></div><p class="chat-note" data-i18n="chatNote">Информационный демо-помощник. Ответы подготовлены заранее.</p></div></aside>
 <script>
 const translations={
-ru:{navHome:"Главная",navProducts:"Направления",navAbout:"О компании",navContact:"Контакты",navCta:"Исследовать&nbsp; ↗",kicker:"НЕЗАВИСИМЫЙ ТЕХНОЛОГИЧЕСКИЙ БРЕНД",hello:"Привет, я",heroText:"Я цифровой проводник в мире TIMANOV. Здесь рождаются полезные продукты, смелые идеи и технологии, которые делают повседневные задачи проще.",explore:"Открыть экосистему",learn:"Узнать о TIMANOV",micro:"ИДЕИ → ПРОТОТИПЫ → РЕШЕНИЯ",chipOne:"Идеи становятся реальностью",chipTwo:"Цифровые продукты",chipThree:"Будущее в разработке",scroll:"ПРОКРУТИ ВНИЗ",directions:"НАШИ НАПРАВЛЕНИЯ",productsTitle:"Полезные цифровые решения — в одном пространстве",productsSub:"TIMANOV развивает технологические проекты. NEXORA объединяет готовые цифровые продукты, а новые направления проходят отдельную разработку и проверку.",p1:"Отдельная экосистема цифровых инструментов для повседневных и рабочих задач. Внутри — самостоятельные мини-приложения, каждое решает конкретную проблему.",p2:"Помощник для разумных покупок: сравнение не только цены товара, но и доставки, надёжности продавца, возврата и итоговой стоимости.",p3:"Эксперименты с ИИ и автоматизацией процессов — от полезных помощников до инструментов, которые сокращают рутинную работу.",openEcosystem:"Открыть экосистему ↗",inDevelopment:"Разработка продолжается",inResearch:"Исследуем возможности",brandRole:"технологический бренд",ecosystemRole:"экосистема цифровых продуктов",badgeEcosystem:"ЭКОСИСТЕМА",badgeDevelopment:"В РАЗРАБОТКЕ",badgeResearch:"ИССЛЕДОВАНИЕ",aboutOver:"НАШ ПОДХОД",aboutTitle:"Будущее начинается с реальных задач",aboutStatement:"Не технологии ради технологий. Решения, которые приносят пользу.",aboutText:"TIMANOV — независимый технологический бренд. Мы начинаем с проблемы человека, проверяем идею на практике и стремимся делать цифровой опыт проще и понятнее.",v1:"Сначала реальная потребность",vd1:"Создаём продукты вокруг задач, которые действительно существуют.",v2:"Простота и доступность",vd2:"Продумываем понятный интерфейс и удобство на любом экране.",v3:"Ответственность и доверие",vd3:"Честно обозначаем возможности продуктов и бережно относимся к данным.",contactOver:"ДАВАЙТЕ СОЗДАВАТЬ БУДУЩЕЕ",contactTitle:"Есть идея? Обсудим.",contactText:"Открыты к вопросам, предложениям и сотрудничеству.",chatRole:"Цифровой проводник TIMANOV",chatWelcome:"Привет! 👋 Я NEX. Могу рассказать о TIMANOV и наших направлениях.",chatAbout:"О TIMANOV",chatProducts:"Наши направления",chatContact:"Связаться с командой",chatNote:"Информационный демо-помощник. Ответы подготовлены заранее.",rCompany:"TIMANOV — независимый технологический бренд. Мы создаём полезные цифровые продукты и исследуем новые технологические решения.",rProducts:"Наши направления: NEXORA — экосистема цифровых продуктов; Smart Shopping — проект умного сравнения покупок; AI & Automation — исследования автоматизации.",rContact:"Напишите нам: nexoraoff01@gmail.com"},
-en:{navHome:"Home",navProducts:"Explore",navAbout:"About",navContact:"Contact",navCta:"Explore&nbsp; ↗",kicker:"INDEPENDENT TECHNOLOGY BRAND",hello:"Hi, I'm",heroText:"I'm your digital guide to TIMANOV. This is where useful products, bold ideas and thoughtful technology come together to make everyday tasks easier.",explore:"Explore the ecosystem",learn:"Discover TIMANOV",micro:"IDEAS → PROTOTYPES → SOLUTIONS",chipOne:"Ideas become reality",chipTwo:"Digital products",chipThree:"Future in progress",scroll:"SCROLL TO EXPLORE",directions:"WHAT WE DO",productsTitle:"Useful digital solutions, connected in one place",productsSub:"TIMANOV develops technology projects. NEXORA brings together available digital products, while new initiatives are developed and validated separately.",p1:"A dedicated ecosystem of digital tools for everyday and business tasks. It brings together independent mini-apps, each built to solve a specific problem.",p2:"A smarter shopping assistant that compares more than item prices — including delivery, seller reliability, returns and the true total cost.",p3:"Exploring AI and process automation — from practical assistants to tools that reduce repetitive work.",openEcosystem:"Explore the ecosystem ↗",inDevelopment:"Development in progress",inResearch:"Exploring possibilities",brandRole:"technology brand",ecosystemRole:"digital product ecosystem",badgeEcosystem:"ECOSYSTEM",badgeDevelopment:"IN DEVELOPMENT",badgeResearch:"RESEARCH",aboutOver:"OUR APPROACH",aboutTitle:"The future starts with real problems",aboutStatement:"Technology for a reason. Solutions that make a difference.",aboutText:"TIMANOV is an independent technology brand. We start with real human needs, test ideas in practice and aim to make digital experiences simpler and more intuitive.",v1:"Real needs come first",vd1:"We build around problems people actually have.",v2:"Simple and accessible",vd2:"We care about clear interfaces and a great experience on every screen.",v3:"Responsibility and trust",vd3:"We are transparent about product capabilities and treat data with care.",contactOver:"LET'S BUILD WHAT'S NEXT",contactTitle:"Have an idea? Let's talk.",contactText:"We welcome questions, ideas and collaboration.",chatRole:"Your TIMANOV digital guide",chatWelcome:"Hello! 👋 I'm NEX. I can tell you about TIMANOV and what we're building.",chatAbout:"About TIMANOV",chatProducts:"Our focus areas",chatContact:"Contact the team",chatNote:"Informational demo assistant. Replies are pre-written.",rCompany:"TIMANOV is an independent technology brand building useful digital products and exploring new technology solutions.",rProducts:"Our focus areas: NEXORA — a digital product ecosystem; Smart Shopping — a smarter shopping comparison project; AI & Automation — automation research.",rContact:"Email us at: nexoraoff01@gmail.com"}
+ru:{navHome:"Главная",navProducts:"Продукты",navAbout:"О компании",navContact:"Контакты",navCta:"Продукты&nbsp; ↗",kicker:"НЕЗАВИСИМЫЙ ТЕХНОЛОГИЧЕСКИЙ БРЕНД",hello:"Привет, я",heroText:"Я цифровой проводник в мире TIMANOV. Здесь рождаются полезные продукты, смелые идеи и технологии, которые делают повседневные задачи проще.",explore:"Открыть экосистему",learn:"Узнать о TIMANOV",micro:"ИДЕИ → ПРОТОТИПЫ → РЕШЕНИЯ",chipOne:"Идеи становятся реальностью",chipTwo:"Цифровые продукты",chipThree:"Будущее в разработке",scroll:"ПРОКРУТИ ВНИЗ",directions:"НАШИ НАПРАВЛЕНИЯ",productsTitle:"Полезные цифровые решения — в одном пространстве",productsSub:"TIMANOV развивает технологические проекты. NEXORA объединяет готовые цифровые продукты, а новые направления проходят отдельную разработку и проверку.",p1:"Отдельная экосистема цифровых инструментов для повседневных и рабочих задач. Внутри — самостоятельные мини-приложения, каждое решает конкретную проблему.",p2:"Помощник для разумных покупок: сравнение не только цены товара, но и доставки, надёжности продавца, возврата и итоговой стоимости.",p3:"Эксперименты с ИИ и автоматизацией процессов — от полезных помощников до инструментов, которые сокращают рутинную работу.",openEcosystem:"Открыть экосистему ↗",inDevelopment:"Разработка продолжается",inResearch:"Исследуем возможности",brandRole:"технологический бренд",ecosystemRole:"экосистема цифровых продуктов",badgeEcosystem:"ЭКОСИСТЕМА",badgeDevelopment:"В РАЗРАБОТКЕ",badgeResearch:"ИССЛЕДОВАНИЕ",aboutOver:"НАШ ПОДХОД",aboutTitle:"Будущее начинается с реальных задач",aboutStatement:"Не технологии ради технологий. Решения, которые приносят пользу.",aboutText:"TIMANOV — независимый технологический бренд. Мы начинаем с проблемы человека, проверяем идею на практике и стремимся делать цифровой опыт проще и понятнее.",v1:"Сначала реальная потребность",vd1:"Создаём продукты вокруг задач, которые действительно существуют.",v2:"Простота и доступность",vd2:"Продумываем понятный интерфейс и удобство на любом экране.",v3:"Ответственность и доверие",vd3:"Честно обозначаем возможности продуктов и бережно относимся к данным.",contactOver:"ДАВАЙТЕ СОЗДАВАТЬ БУДУЩЕЕ",contactTitle:"Есть идея? Обсудим.",contactText:"Открыты к вопросам, предложениям и сотрудничеству.",chatRole:"Цифровой проводник TIMANOV",chatWelcome:"Привет! 👋 Я NEX. Могу рассказать о TIMANOV и наших направлениях.",chatAbout:"О TIMANOV",chatProducts:"Наши направления",chatContact:"Связаться с командой",chatNote:"Информационный демо-помощник. Ответы подготовлены заранее.",rCompany:"TIMANOV — независимый технологический бренд. Мы создаём полезные цифровые продукты и исследуем новые технологические решения.",rProducts:"Наши направления: NEXORA — экосистема цифровых продуктов; Smart Shopping — проект умного сравнения покупок; AI & Automation — исследования автоматизации.",rContact:"Напишите нам: nexoraoff01@gmail.com"},
+en:{navHome:"Home",navProducts:"Products",navAbout:"About",navContact:"Contact",navCta:"Products&nbsp; ↗",kicker:"INDEPENDENT TECHNOLOGY BRAND",hello:"Hi, I'm",heroText:"I'm your digital guide to TIMANOV. This is where useful products, bold ideas and thoughtful technology come together to make everyday tasks easier.",explore:"Explore the ecosystem",learn:"Discover TIMANOV",micro:"IDEAS → PROTOTYPES → SOLUTIONS",chipOne:"Ideas become reality",chipTwo:"Digital products",chipThree:"Future in progress",scroll:"SCROLL TO EXPLORE",directions:"WHAT WE DO",productsTitle:"Useful digital solutions, connected in one place",productsSub:"TIMANOV develops technology projects. NEXORA brings together available digital products, while new initiatives are developed and validated separately.",p1:"A dedicated ecosystem of digital tools for everyday and business tasks. It brings together independent mini-apps, each built to solve a specific problem.",p2:"A smarter shopping assistant that compares more than item prices — including delivery, seller reliability, returns and the true total cost.",p3:"Exploring AI and process automation — from practical assistants to tools that reduce repetitive work.",openEcosystem:"Explore the ecosystem ↗",inDevelopment:"Development in progress",inResearch:"Exploring possibilities",brandRole:"technology brand",ecosystemRole:"digital product ecosystem",badgeEcosystem:"ECOSYSTEM",badgeDevelopment:"IN DEVELOPMENT",badgeResearch:"RESEARCH",aboutOver:"OUR APPROACH",aboutTitle:"The future starts with real problems",aboutStatement:"Technology for a reason. Solutions that make a difference.",aboutText:"TIMANOV is an independent technology brand. We start with real human needs, test ideas in practice and aim to make digital experiences simpler and more intuitive.",v1:"Real needs come first",vd1:"We build around problems people actually have.",v2:"Simple and accessible",vd2:"We care about clear interfaces and a great experience on every screen.",v3:"Responsibility and trust",vd3:"We are transparent about product capabilities and treat data with care.",contactOver:"LET'S BUILD WHAT'S NEXT",contactTitle:"Have an idea? Let's talk.",contactText:"We welcome questions, ideas and collaboration.",chatRole:"Your TIMANOV digital guide",chatWelcome:"Hello! 👋 I'm NEX. I can tell you about TIMANOV and what we're building.",chatAbout:"About TIMANOV",chatProducts:"Our focus areas",chatContact:"Contact the team",chatNote:"Informational demo assistant. Replies are pre-written.",rCompany:"TIMANOV is an independent technology brand building useful digital products and exploring new technology solutions.",rProducts:"Our focus areas: NEXORA — a digital product ecosystem; Smart Shopping — a smarter shopping comparison project; AI & Automation — automation research.",rContact:"Email us at: nexoraoff01@gmail.com"}
 };
 let lang="ru";
 function setLanguage(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===next));document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.innerHTML=translations[next][key]});}
 document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+function syncProductLinks(){document.querySelectorAll("[data-ru][data-en]").forEach(a=>{a.href=a.getAttribute(lang==="en"?"data-en":"data-ru")})}
+const _setLanguage=setLanguage;setLanguage=function(next){_setLanguage(next);syncProductLinks()};
+
 const nav=document.getElementById("mainNav");document.getElementById("menuToggle").addEventListener("click",()=>nav.classList.toggle("open"));nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();
 const chat=document.getElementById("chat");document.getElementById("chatLaunch").addEventListener("click",()=>chat.classList.toggle("open"));document.getElementById("chatClose").addEventListener("click",()=>chat.classList.remove("open"));
 document.querySelectorAll("[data-topic]").forEach(b=>b.addEventListener("click",()=>{document.getElementById("reply").textContent=translations[lang]["r"+({company:"Company",products:"Products",contact:"Contact"}[b.dataset.topic])];}));
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-const canvas=document.getElementById("stars"),ctx=canvas.getContext("2d");let stars=[],w=0,h=0;
-function resize(){const dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(110,Math.floor(w*h/10000))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.25+.25,a:Math.random()*.55+.12,s:Math.random()*.18+.035,p:Math.random()*6.28}))}
-function draw(){ctx.clearRect(0,0,w,h);for(const s of stars){s.p+=.012;s.y-=s.s;if(s.y<0)s.y=h;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle="rgba(130,205,255,"+(s.a*(.65+.35*Math.sin(s.p)))+")";ctx.fill()}requestAnimationFrame(draw)}
-addEventListener("resize",resize);resize();draw();
+const canvas=document.getElementById("stars"),ctx=canvas.getContext("2d");let stars=[],w=0,h=0,comets=[],nextComet=0,running=true,raf=0;
+const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)");
+function resize(){const dpr=Math.min(devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);const cap=w<700?28:70;stars=Array.from({length:Math.min(cap,Math.floor(w*h/14000))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.3+.3,a:Math.random()*.55+.18,s:Math.random()*.16+.03,p:Math.random()*6.28,dx:(Math.random()-.5)*.12}))}
+function spawnComet(now){const fromLeft=Math.random()>.35;comets.push({x:fromLeft?-40:Math.random()*w*.7,y:Math.random()*h*.55,vx:fromLeft?7+Math.random()*4:-(6+Math.random()*3),vy:2.2+Math.random()*2.2,life:1,len:90+Math.random()*70});nextComet=now+4000+Math.random()*4000}
+function draw(now){if(!running)return;ctx.clearRect(0,0,w,h);const t=now||0;
+for(const s of stars){s.p+=.012;s.y-=s.s;s.x+=s.dx;if(s.y<0)s.y=h;if(s.x<0)s.x=w;if(s.x>w)s.x=0;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle="rgba(240,214,150,"+(s.a*(.55+.45*Math.sin(s.p)))+")";ctx.fill()}
+const shimmer=(Math.sin(t/1400)+1)/2;ctx.strokeStyle="rgba(232,205,140,"+(0.05+shimmer*0.10)+")";ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,h*0.18);ctx.bezierCurveTo(w*0.25,h*0.05,w*0.55,h*0.32,w,h*0.12);ctx.stroke();ctx.beginPath();ctx.moveTo(w*0.05,h*0.78);ctx.bezierCurveTo(w*0.35,h*0.62,w*0.7,h*0.9,w,h*0.7);ctx.stroke();
+if(!nextComet)nextComet=t+1800;if(t>nextComet)spawnComet(t);
+for(const c of comets){c.x+=c.vx;c.y+=c.vy;c.life-=0.012;const g=ctx.createLinearGradient(c.x,c.y,c.x-c.vx*c.len/6,c.y-c.vy*c.len/6);g.addColorStop(0,"rgba(255,244,210,"+Math.max(c.life,0)+")");g.addColorStop(1,"rgba(211,174,93,0)");ctx.strokeStyle=g;ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(c.x,c.y);ctx.lineTo(c.x-c.vx*c.len/6,c.y-c.vy*c.len/6);ctx.stroke();ctx.beginPath();ctx.arc(c.x,c.y,2.2,0,Math.PI*2);ctx.fillStyle="rgba(255,246,220,"+Math.max(c.life,0)+")";ctx.fill()}
+comets=comets.filter(c=>c.life>0&&c.x>-160&&c.x<w+160&&c.y<h+80);
+raf=requestAnimationFrame(draw)}
+function startSky(){if(reduceMotion.matches){running=false;resize();ctx.clearRect(0,0,w,h);for(const s of stars){ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle="rgba(232,205,140,"+s.a+")";ctx.fill()}return}if(document.hidden){running=false;return}if(!running){running=true;raf=requestAnimationFrame(draw)}else if(!raf){running=true;raf=requestAnimationFrame(draw)}}
+addEventListener("resize",resize);resize();
+if(reduceMotion.matches){startSky()}else{running=true;raf=requestAnimationFrame(draw)}
+document.addEventListener("visibilitychange",()=>{if(document.hidden){running=false;cancelAnimationFrame(raf);raf=0}else{startSky()}});
+if(reduceMotion.addEventListener)reduceMotion.addEventListener("change",startSky);
 if(matchMedia("(pointer:fine)").matches){addEventListener("pointermove",e=>{document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")},{passive:true})}
 
 /* NEX presence: gaze-follow, touch reactions and rotating greetings */
@@ -212,4 +424,35 @@ const nexGreetings={ru:["Привет, я <span style=\"color:var(--cyan)\">NEX<
 let greetingIndex=0;
 const nexGreeting=document.querySelector(".hero-copy h2");
 if(nexGreeting){setInterval(()=>{greetingIndex=(greetingIndex+1)%3;nexGreeting.animate([{opacity:1,transform:"translateY(0)"},{opacity:0,transform:"translateY(7px)"}],{duration:180}).onfinish=()=>{nexGreeting.innerHTML=nexGreetings[lang][greetingIndex];nexGreeting.animate([{opacity:0,transform:"translateY(-7px)"},{opacity:1,transform:"translateY(0)"}],{duration:260});}},6500);}
+
+(function(){
+  var v=document.querySelector(".mascot-wrap video.mascot");
+  if(!v) return;
+  var mq=matchMedia("(prefers-reduced-motion: reduce)");
+  function sync(){
+    if(mq.matches){ v.pause(); v.removeAttribute("autoplay"); }
+    else { var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
+  }
+  sync();
+  if(mq.addEventListener) mq.addEventListener("change", sync);
+})();
+
+(function(){
+  const links=[...document.querySelectorAll("#mainNav [data-nav]")];
+  const ids=["home","catalog","about","contact"];
+  function mark(){
+    let current="home";
+    for(const id of ids){
+      const el=document.getElementById(id);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<=140) current=id;
+    }
+    links.forEach(a=>a.classList.toggle("active", a.dataset.nav===current));
+  }
+  addEventListener("scroll", mark, {passive:true});
+  mark();
+  const toggle=document.getElementById("menuToggle");
+  if(toggle){toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-controls","mainNav");toggle.addEventListener("click",()=>{const open=document.getElementById("mainNav").classList.contains("open");toggle.setAttribute("aria-expanded", open?"true":"false");});}
+})();
+
 </script></body></html>
