@@ -5,6 +5,8 @@ export async function onRequest(context) {
   const url = new URL(context.request.url);
   if (HOME.has(url.pathname)) return context.next();
 
+  if (url.pathname.startsWith("/assets/timanov/")) return context.next();
+
   if (url.pathname.startsWith("/assets/")) {
     const local = await context.next();
     const type = local.headers.get("content-type") || "";
