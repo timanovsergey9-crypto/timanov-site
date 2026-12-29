@@ -200,9 +200,8 @@ if(nexFigure && matchMedia("(pointer:fine)").matches){
 if(nexFigure){
  nexFigure.addEventListener("click",()=>{nexFigure.animate([{transform:"translateY(0) scale(1)"},{transform:"translateY(-18px) scale(1.035)"},{transform:"translateY(0) scale(1)"}],{duration:650,easing:"cubic-bezier(.2,.8,.2,1)"});});
 }
-const nexGreetings={ru:["Привет! Я — NEX 👋","Рад видеть тебя в TIMANOV!","Давай исследовать новые идеи ✨"],en:["Hey! I'm NEX 👋","Welcome to TIMANOV!","Let's explore what's next ✨"]};
+const nexGreetings={ru:["Привет, я <span style=\"color:var(--cyan)\">NEX</span> 👋","Рад видеть тебя здесь! ✨","Готов исследовать будущее? 🚀"],en:["Hi, I'm <span style=\"color:var(--cyan)\">NEX</span> 👋","Great to see you here! ✨","Ready to explore what's next? 🚀"]};
 let greetingIndex=0;
 const nexGreeting=document.querySelector(".hero-copy h2");
-if(nexGreeting){setInterval(()=>{greetingIndex=(greetingIndex+1)%3;nexGreeting.animate([{opacity:1,transform:"translateY(0)"},{opacity:0,transform:"translateY(7px)"}],{duration:180}).onfinish=()=>{nexGreeting.innerHTML=(lang==="ru"?"Привет, я ":"Hi, I'm " )+'<span style="color:var(--cyan)">NEX</span> 👋';nexGreeting.title=nexGreetings[lang][greetingIndex];nexGreeting.animate([{opacity:0,transform:"translateY(-7px)"},{opacity:1,transform:"translateY(0)"}],{duration:260});}},6500);}
-
+if(nexGreeting){setInterval(()=>{greetingIndex=(greetingIndex+1)%3;nexGreeting.animate([{opacity:1,transform:"translateY(0)"},{opacity:0,transform:"translateY(7px)"}],{duration:180}).onfinish=()=>{nexGreeting.innerHTML=nexGreetings[lang][greetingIndex];nexGreeting.animate([{opacity:0,transform:"translateY(-7px)"},{opacity:1,transform:"translateY(0)"}],{duration:260});}},6500);}
 </script></body></html>
