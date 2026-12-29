@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#FBE7B0"/><stop offset="0.5" stop-color="#E0BC70"/><stop offset="1" stop-color="#C2954A"/>
+</linearGradient>
+<radialGradient id="e" cx="0.5" cy="0.45" r="0.75"><stop offset="0" stop-color="#0E3322"/><stop offset="1" stop-color="#020B08"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#e)"/>
+<path d="M 256.00 16.00 L 463.85 136.00 L 463.85 376.00 L 256.00 496.00 L 48.15 376.00 L 48.15 136.00 Z" fill="url(#e)"/>
+<path d="M 256.00 16.00 L 463.85 136.00 L 463.85 376.00 L 256.00 496.00 L 48.15 376.00 L 48.15 136.00 Z M 256.00 60.00 L 425.74 158.00 L 425.74 354.00 L 256.00 452.00 L 86.26 354.00 L 86.26 158.00 Z" fill="url(#g)" fill-rule="evenodd"/>
+<path d="M 132.00 146.00 L 380.00 146.00 L 380.00 206.00 L 344.00 206.00 L 344.00 192.00 L 284.00 192.00 L 284.00 340.00 L 316.00 372.00 L 196.00 372.00 L 228.00 340.00 L 228.00 192.00 L 168.00 192.00 L 168.00 206.00 L 132.00 206.00 Z" fill="url(#g)"/>
+</svg>

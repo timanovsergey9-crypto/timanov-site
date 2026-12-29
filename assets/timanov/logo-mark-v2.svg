@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gFrame" x1="0.1" y1="0" x2="0.85" y2="1">
+    <stop offset="0" stop-color="#FFF3CF"/>
+    <stop offset="0.14" stop-color="#F3D48C"/>
+    <stop offset="0.30" stop-color="#C99A45"/>
+    <stop offset="0.42" stop-color="#F9E3A8"/>
+    <stop offset="0.55" stop-color="#D3AE5D"/>
+    <stop offset="0.70" stop-color="#9A7030"/>
+    <stop offset="0.84" stop-color="#E9C77E"/>
+    <stop offset="1" stop-color="#B8893A"/>
+  </linearGradient>
+  <linearGradient id="gFrameEdge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF8E2"/>
+    <stop offset="0.5" stop-color="#E6C27A"/>
+    <stop offset="1" stop-color="#8A6428"/>
+  </linearGradient>
+  <linearGradient id="gInnerLine" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBE7B0"/>
+    <stop offset="0.5" stop-color="#D3AE5D"/>
+    <stop offset="1" stop-color="#A87E36"/>
+  </linearGradient>
+  <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFF6DA"/>
+    <stop offset="0.45" stop-color="#F9E3A8"/>
+    <stop offset="1" stop-color="#E2BE72"/>
+  </linearGradient>
+  <linearGradient id="gFrontL" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#F1D28A"/>
+    <stop offset="0.5" stop-color="#D3AE5D"/>
+    <stop offset="1" stop-color="#A87E36"/>
+  </linearGradient>
+  <linearGradient id="gFrontR" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#FBE7B0"/>
+    <stop offset="0.5" stop-color="#E0BC70"/>
+    <stop offset="1" stop-color="#BE9345"/>
+  </linearGradient>
+  <linearGradient id="gSideL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#C9A055"/>
+    <stop offset="1" stop-color="#7E5A22"/>
+  </linearGradient>
+  <linearGradient id="gSideR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E8C87E"/>
+    <stop offset="1" stop-color="#9C7430"/>
+  </linearGradient>
+  <linearGradient id="gStemL" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#9C7430"/>
+    <stop offset="0.35" stop-color="#C79B4C"/>
+    <stop offset="1" stop-color="#E8C87E"/>
+  </linearGradient>
+  <linearGradient id="gStemR" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F6DC9C"/>
+    <stop offset="0.45" stop-color="#DDB86A"/>
+    <stop offset="1" stop-color="#A87E36"/>
+  </linearGradient>
+  <linearGradient id="gFoot" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E9C77E" stop-opacity="0"/>
+    <stop offset="1" stop-color="#7A5620" stop-opacity="0.55"/>
+  </linearGradient>
+  <radialGradient id="gEmerald" cx="0.5" cy="0.42" r="0.7">
+    <stop offset="0" stop-color="#123A27"/>
+    <stop offset="0.6" stop-color="#0A2418"/>
+    <stop offset="1" stop-color="#05160F"/>
+  </radialGradient>
+  <radialGradient id="gGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#D3AE5D" stop-opacity="0.28"/>
+    <stop offset="0.7" stop-color="#D3AE5D" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#D3AE5D" stop-opacity="0"/>
+  </radialGradient>
+
+  <filter id="blur6" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+<radialGradient id="gEmeraldBg" cx="0.5" cy="0.45" r="0.75">
+    <stop offset="0" stop-color="#0E3322"/>
+    <stop offset="1" stop-color="#020B08"/>
+  </radialGradient></defs>
+<path d="M 256.00 20.00 L 460.38 138.00 L 460.38 374.00 L 256.00 492.00 L 51.62 374.00 L 51.62 138.00 Z M 256.00 52.00 L 432.67 154.00 L 432.67 358.00 L 256.00 460.00 L 79.33 358.00 L 79.33 154.00 Z" fill="url(#gFrame)" fill-rule="evenodd"/>
+  <path d="M 256.00 20.00 L 460.38 138.00 L 460.38 374.00 L 256.00 492.00 L 51.62 374.00 L 51.62 138.00 Z" fill="none" stroke="url(#gFrameEdge)" stroke-width="2.2" stroke-linejoin="miter"/>
+  <path d="M 256.00 52.00 L 432.67 154.00 L 432.67 358.00 L 256.00 460.00 L 79.33 358.00 L 79.33 154.00 Z" fill="none" stroke="#5E4318" stroke-opacity="0.75" stroke-width="2.4" stroke-linejoin="miter"/>
+  <path d="M 256.00 64.00 L 422.28 160.00 L 422.28 352.00 L 256.00 448.00 L 89.72 352.00 L 89.72 160.00 Z" fill="none" stroke="url(#gInnerLine)" stroke-width="3" stroke-linejoin="miter"/>
+  <path d="M 140.00 150.00 L 372.00 150.00 L 372.00 214.00 L 342.00 190.00 L 281.00 190.00 L 281.00 338.00 L 312.00 372.00 L 200.00 372.00 L 231.00 338.00 L 231.00 190.00 L 170.00 190.00 L 140.00 214.00 Z" fill="#000000" fill-opacity="0.45" transform="translate(3 6)" filter="url(#blur6)"/>
+  <path d="M 140.00 150.00 L 372.00 150.00 L 372.00 214.00 L 342.00 190.00 L 281.00 190.00 L 281.00 338.00 L 312.00 372.00 L 200.00 372.00 L 231.00 338.00 L 231.00 190.00 L 170.00 190.00 L 140.00 214.00 Z" fill="url(#gFrontL)"/>
+  <path d="M 140.00 150.00 L 372.00 150.00 L 363.00 159.00 L 149.00 159.00 Z" fill="url(#gTop)"/>
+  <path d="M 149.00 159.00 L 256.00 159.00 L 256.00 190.00 L 170.00 190.00 L 140.00 214.00 L 140.00 162.00 Z" fill="url(#gFrontL)"/>
+  <path d="M 256.00 159.00 L 363.00 159.00 L 372.00 162.00 L 372.00 214.00 L 342.00 190.00 L 256.00 190.00 Z" fill="url(#gFrontR)"/>
+  <path d="M 140.00 150.00 L 149.00 159.00 L 140.00 162.00 L 140.00 214.00 Z" fill="url(#gSideL)"/>
+  <path d="M 372.00 150.00 L 363.00 159.00 L 372.00 162.00 L 372.00 214.00 Z" fill="url(#gSideR)"/>
+  <path d="M 231.00 190.00 L 256.00 190.00 L 256.00 372.00 L 200.00 372.00 L 231.00 338.00 Z" fill="url(#gStemL)"/>
+  <path d="M 256.00 190.00 L 281.00 190.00 L 281.00 338.00 L 312.00 372.00 L 256.00 372.00 Z" fill="url(#gStemR)"/>
+  <path d="M 200 372 L 312 372 L 306 365 L 206 365 Z" fill="#7A5620" fill-opacity="0.45"/>
+  <path d="M 140.00 150.00 L 372.00 150.00 L 372.00 214.00 L 342.00 190.00 L 281.00 190.00 L 281.00 338.00 L 312.00 372.00 L 200.00 372.00 L 231.00 338.00 L 231.00 190.00 L 170.00 190.00 L 140.00 214.00 Z" fill="none" stroke="#6E4F1C" stroke-opacity="0.55" stroke-width="1.6" stroke-linejoin="miter"/>
+  <line x1="256" y1="192" x2="256" y2="369" stroke="#FFF1C8" stroke-opacity="0.55" stroke-width="1.6"/>
+</svg>
